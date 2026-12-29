@@ -14,7 +14,7 @@ AGS-CB*Chubut*AGS*AR**
 AGS-NE*Neuquén*AGS*AR**
 AGS-RN*Rio Negro*AGS*AR**
 AGS-SC*Santa Cruz*AGS*AR**
-AGS-SF*Santa Fé*AGS*AR**
+AGE-SF*Santa Fé*AGE*AR**
 AGS-TF*Tierra del Fuego (Argentina)*AGS*AR**
 AGW-CA*Catamarca*AGW*AR**
 AGW-JU*Jujuy*AGW*AR**
@@ -33,7 +33,7 @@ ALT-OO*Altay*ALT*RU**
 ALU-OO*Aleutian Is.*ALU*US**
 AMU-OO*Amur*AMU*RU**
 AND-AN*Andaman Is.*AND*IN**
-AND-CO*Coco Is.*AND*BU**
+AND-CO*Coco Is.*AND*MM**
 ANG-OO*Angola*ANG*AO**
 ANT-OO*Antarctica*ANT*AQ**
 ARI-OO*Arizona*ARI*US**
@@ -61,10 +61,10 @@ BGM-BE*Belgium*BGM*BE**
 BGM-LU*Luxembourg*BGM*LU**
 BIS-OO*Bismarck Archipelago*BIS*PG**
 BKN-OO*Burkina*BKN*BF**
-BLR-OO*Belarus*BLR*RU**
+BLR-OO*Belarus*BLR*BY**
 BLT-ES*Estonia*BLT*EE**
 BLT-KA*Kaliningrad*BLT*RU**
-BLT-LA*Latvia*BLT*RU**
+BLT-LA*Latvia*BLT*LV**
 BLT-LI*Lithuania*BLT*LT**
 BLZ-OO*Belize*BLZ*BZ**
 BOL-OO*Bolivia*BOL*BO**
@@ -188,8 +188,8 @@ CTM-OO*Chatham Is.*CTM*NZ**
 CUB-OO*Cuba*CUB*CU**
 CVI-OO*Cape Verde*CVI*CV**
 CYP-OO*Cyprus*CYP*CY**
-CZE-CZ*Czech Republic*CZE*SK**
-CZE-SK*Slovakia*CZE*CZ**
+CZE-CZ*Czech Republic*CZE*CZ**
+CZE-SL*Slovakia*CZE*SK**
 DEL-OO*Delaware*DEL*US**
 DEN-OO*Denmark*DEN*DK**
 DJI-OO*Djibouti*DJI*DJ**
@@ -238,7 +238,7 @@ GUA-OO*Guatemala*GUA*GT**
 GUI-OO*Guinea*GUI*GN**
 GUY-OO*Guyana*GUY*GY**
 HAI-HA*Haiti*HAI*HT**
-HAI-NI*Navassa I.*HAI*PR**
+HAI-NI*Navassa I.*HAI*UM**
 HAW-HI*Hawaiian Is.*HAW*US**
 HAW-JI*Johnston I.*HAW*UM**
 HAW-MI*Midway Is.*HAW*UM**
@@ -400,7 +400,7 @@ MXT-QR*Quintana Roo*MXT*MX**
 MXT-TB*Tabasco*MXT*MX**
 MXT-YU*Yucatán*MXT*MX**
 MYA-OO*Myanmar*MYA*MM**
-NAM-OO*Namibia*NAM*ZA**
+NAM-OO*Namibia*NAM*NA**
 NAT-OO*KwaZulu-Natal*NAT*ZA**
 NBR-OO*New Brunswick*NBR*CA**
 NCA-OO*North Carolina*NCA*US**
@@ -487,8 +487,8 @@ SAS-OO*Saskatchewan*SAS*CA**
 SAU-OO*Saudi Arabia*SAU*SA**
 SCA-OO*South Carolina*SCA*US**
 SCI-OO*Society Is.*SCI*PF**
-SCS-PI*Paracel Is.*SCS*PI**
-SCS-SI*Spratly Is.*SCS*SI**
+SCS-PI*Paracel Is.*SCS*PI**Unofficial WGSRPD code. Not assigned in ISO 3166-1.
+SCS-SI*Spratly Is.*SCS*SP**Unofficial WGSRPD code. Not assigned in ISO 3166-1.
 SCZ-OO*Santa Cruz Is.*SCZ*SB**
 SDA-OO*South Dakota*SDA*US**
 SEL-OO*Selvagens*SEL*PT**
@@ -592,13 +592,13 @@ XMS-OO*Christmas I.*XMS*CX**
 YAK-OO*Yakutskiya*YAK*RU**
 YEM-NY*North Yemen*YEM*YE**
 YEM-SY*South Yemen*YEM*YE**
-YUG-BH*Bosnia-Herzegovina*YUG*YU**
+YUG-BH*Bosnia-Herzegovina*YUG*BA**
 YUG-CR*Croatia*YUG*HR**
 YUG-KO*Kosovo*YUG*YU**
 YUG-MA*Macedonia*YUG*MK**
 YUG-MN*Montenegro*YUG*YU**
 YUG-SE*Serbia*YUG*YU**
-YUG-SL*Slovenia*YUG*SL**
+YUG-SL*Slovenia*YUG*SI**
 YUK-OO*Yukon*YUK*CA**
 ZAI-OO*Zaire*ZAI*CD**
 ZAM-OO*Zambia*ZAM*ZM**
