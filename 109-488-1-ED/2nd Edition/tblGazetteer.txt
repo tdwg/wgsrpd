@@ -1614,7 +1614,7 @@ ID*Gazetteer*L1 code*L2 code*L3 code*L4 code*Kew region code*Kew region subdivis
 1906*Santa Cruz I.*8,00*83,00*GAL*GAL-OO*17,00**West Tropical South America**[Galápagos]
 1907*Santa Cruz Is.*6,00*60,00*SCZ*SCZ-OO*9,00*A*Melanesia**[South Pacific]
 1908*Santa Cruz*8,00*85,00*AGS*AGS-SC*18,00**Temperate South America**[Argentina]
-1909*Santa Fé*8,00*85,00*AGS*AGS-SF*18,00**Temperate South America**
+1909*Santa Fé*8,00*85,00*AGE*AGE-SF*18,00**Temperate South America**
 1910*Santa Isabel*6,00*60,00*SOL*SOL-SO*9,00*A*Melanesia**
 1911*Santa Maria*2,00*21,00*AZO*AZO-OO*2,00*C*Atlantic Islands**
 1912*Santa Maria I.*6,00*60,00*VAN*VAN-OO*9,00*A*Melanesia**[Vanuatu]
@@ -2106,7 +2106,7 @@ ID*Gazetteer*L1 code*L2 code*L3 code*L4 code*Kew region code*Kew region subdivis
 2402*Uruguay*8,00*85,00*URU*URU-OO*18,00**Temperate South America**
 2405*Lindsay Is.*6,00*60,00*SOL*SOL-SO*9,00*A*Melanesia**part of Brummitt Federation
 2407*Czech Republic*1,00*11,00*CZE*CZE-CZ*1,00**Europe**
-2408*Slovakia*1,00*11,00*CZE*CZE-SK*1,00**Europe**
+2408*Slovakia*1,00*11,00*CZE*CZE-SL*1,00**Europe**
 2409*Slovenia*1,00*13,00*YUG*YUG-SL*1,00**Europe**
 2410*Islas Chafarinas*2,00*20,00*MOR*MOR-SP*2,00*B*North Africa**
 2411*Chafarinas Is.*2,00*20,00*MOR*MOR-SP*2,00*B*North Africa*Islas Chafarinas*
